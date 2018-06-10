@@ -1,4 +1,4 @@
-## **How to Use GNGL with Visual Studio**
+## **How to Use _GNGL_ with _Visual Studio_**
 
 ### **Configuring the Headers**
 First of all, you have to set up your project settings in _**Visual Studio**_ to integrate the modules that you want. If you are using a recent version of the IDE, then you have to access the **"C++ - General"** settings of your project; under the **"Additional Include Directories"** option, you have to specify the name of the folder where the provided header files of the library are located. It's recommended to keep the directory structure that we set up for the library. That way, you could create a "Dependencies" folder in the same directory of your solution, and there paste the contents of _GNGL._ In that case, a valid entry for this would be: _**$(SolutionDir)Dependencies\GNGL\include**._ That will make sure _Visual Studio_ knows where to look for the headers of the modules you require.
