@@ -44,7 +44,7 @@ Sets a new limit to the maximum number of _**scoreRegs**_ that the leaderboard h
 Returns the best _**scoreReg**_ from the leaderboard.  
 **WARNING:** call this only if you know that the leaderboard isn't empty, as there is no error handling for the method yet.
 
-* `string getBestPlayer() const`
+* `string getBestPlayer() const`  
 Returns the name of the best player (without its score value) as a string.  
 **WARNING:** call this only if you know that the leaderboard isn't empty, as there is no error handling for the method yet.
 
